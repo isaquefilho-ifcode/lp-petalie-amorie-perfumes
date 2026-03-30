@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(
+    circle,
+    rgb(244, 244, 244) 0%,
+    rgb(225, 215, 241) 40%,
+    rgb(56, 16, 164) 100%
+  );
+}
+
+/* HEADER */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 15px 40px;
+  position: relative;
+  background-color: #0d1b2a;
+
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 130px;
+}
+
+/* MENU */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 22px;
+  margin-left: 70px;
+  transition: all 0.3s ease-in-out;
+}
+
+nav ul li:hover {
+  color: #6246ea;
+  transform: translateY(-2px);
+}
+
+.b1 {
+  padding-bottom: 16px;
+  padding-top: 16px;
+  padding-left: 18px;
+  padding-right: 18px;
+  border-radius: 28px;
+  border: 0px;
+  background: linear-gradient(to right, #6246ea, #4693ea);
+  color: #b4b4b4;
+  font-size: 21px;
+  font-family: "Stack Sans Headline", sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 8px 8px 13px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+.b1:hover {
+  transform: scale(1.03);
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 60vh; /* Diminua de 100vh para 60vh ou 70vh */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  margin-top: 160px;
+}
+
+.bg-video {
+  position: relative; /* OU remove completamente */
+  max-width: 70%;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto; /* centraliza horizontalmente */
+  border-radius: 0 0 20px 20px; /* opcional */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); /* seu efeito */
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+footer {
+  background-color: #0d1b2a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* SEÇÕES */
+
+.box-produtos {
+  display: flex; /* Coloca os filhos (div class="caixa") lado a lado */
+  justify-content: center; /* Centraliza o grupo todo no meio da tela */
+  gap: 100px; /* Cria o espaçamento entre as caixas */
+  flex-wrap: wrap; /* Se não couber na tela, elas pulam para baixo (importante para celular) */
+  width: 100%; /* Garante que ocupe a largura total disponível */
+  padding: 20px; /* Um respiro nas bordas */
+}
+
+/* .dentro-da-box-produtos {
+  display: flex;
+} */
+
+#produtos {
+  background: #ffffff;
+}
+
+#produtos h2 {
+  font-size: 60px;
+  margin-bottom: 50px;
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+}
+
+.caixa {
+  background-color: #fff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 16px;
+  box-shadow: 0 0 20px #6246ea;
+  transition: all 0.3s ease-in-out;
+}
+
+.caixa:hover {
+  transform: scale(1.03);
+  background: radial-gradient(
+    circle,
+    rgb(244, 244, 244) 0%,
+    rgb(225, 215, 241) 40%,
+    rgb(56, 16, 164) 100%
+  );
+}
+
+.caixa img {
+  width: 220px;
+  border-radius: 20px;
+}
+
+.caixa h3 {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.botoes {
+  display: flex;
+  gap: 20px;
+}
+
+.b2 {
+  font-size: 15px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 8px;
+  border: none;
+  font-family: "Stack Sans Headline", sans-serif;
+  font-weight: 500;
+  /* background: linear-gradient(to right, #6246ea, #4693ea); */
+  background-color: rgb(209, 209, 209);
+  box-shadow: 0 0 5px #0d1b2a;
+  transition: all 0.3s ease-in-out;
+}
+
+.b2:hover {
+  background: linear-gradient(to right, #6246ea, #4693ea);
+  color: #fff;
+}
+
+.b3 {
+  font-size: 15px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 8px;
+  border: 0px;
+  color: white;
+  font-family: "Stack Sans Headline", sans-serif;
+  font-weight: 500;
+  background: linear-gradient(to right, #6246ea, #4693ea);
+  box-shadow: 0 0 5px #0d1b2a;
+  transition: all 0.3s ease-in-out;
+}
+
+.b3:hover {
+  background: linear-gradient(to right, #367ac7, #452fb1);
+}
+
+#quem-somos {
+  background: radial-gradient(
+    circle,
+    rgb(244, 244, 244) 0%,
+    rgb(225, 215, 241) 40%,
+    rgb(93, 16, 164) 100%
+  );
+  box-shadow: 3px 0 30px #6246ea;
+}
+
+#quem-somos h2 {
+  font-size: 60px;
+  margin-bottom: 50px;
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+}
+
+/* QUEM SOMOS NÓS */
+
+.antes-do-nos {
+  display: flex; /* Isso ativa os comandos de alinhamento */
+  justify-content: center; /* Agora sim, ele joga o conteúdo pro centro */
+  width: 100%; /* Garante que o container use a largura toda da tela */
+  padding: 20px 0;
+}
+
+.Nos {
+  background-color: white;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 25px;
+  padding-top: 25px;
+  border-radius: 16px;
+  max-width: 600px;
+  box-shadow: 1px 1px 15px #0d1b2a8a;
+}
+
+/* RODA PÉ */
+
+.redes-sociais {
+  display: flex; /* Coloca os itens em linha */
+  justify-content: center; /* Centraliza os ícones no meio do rodapé */
+  gap: 100px; /* Cria o espaçamento exato entre eles */
+  margin-bottom: 20px; /* Mantém o espaço para o texto debaixo */
+}
+
+.p1 {
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1400px) {
+  .box-produtos {
+    display: flex;
+    gap: 230px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .box-produtos {
+    display: flex;
+    gap: 180px;
+  }
+}
